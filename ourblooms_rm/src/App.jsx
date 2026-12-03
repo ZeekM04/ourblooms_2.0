@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
@@ -13,9 +14,13 @@ import Forgot from './components/Forgot/Forgot'
 
 import './App.css'
 
-function App() {
+function AppContent() {
+  const location = useLocation()
+
+  const hideFooter = ['/signup', '/login', '/forgot'].includes(location.pathname)
+
   return (
-    <BrowserRouter>
+    <>
       <Navbar />
 
       <Routes>
@@ -27,10 +32,17 @@ function App() {
         <Route path="/forgot" element={<Forgot />} />
       </Routes>
 
-      <Footer />
+      {!hideFooter && <Footer />}
+    </>
+  )
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
     </BrowserRouter>
   )
 }
 
 export default App
-

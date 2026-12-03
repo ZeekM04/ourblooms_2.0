@@ -1,75 +1,90 @@
 import { Link } from 'react-router-dom'
 
 
-import i1 from '../../assets/LogIn/Image.png'
-import i2 from '../../assets/LogIn/Image-1.png'
-import i3 from '../../assets/LogIn/Image-2.png'
+import i1 from '../../assets/SignUp/Image.png'
+import i2 from '../../assets/SignUp/Image-1.png'
+import i3 from '../../assets/SignUp/Image-2.png'
 
 
-import '../../styles/LogIn.css'
+import '../../styles/SignUp.css'
 
 
-function LogIn() {
-  return (
-    <div className="login-page">
-      <div className="login-image">
-        <picture>
-          <source media="(max-width: 799px)" srcSet={i3} />
-          <source media="(max-width: 1199px)" srcSet={i2} />
-          <img src={i1} alt="White lily flower" />
-        </picture>
-      </div>
+function SignUp() {
+ return (
+   <div className="signup-page">
+     <div className="signup-image">
+       <picture>
+         <source media="(max-width: 799px)" srcSet={i3} />
+         <source media="(max-width: 1199px)" srcSet={i2} />
+         <img src={i1} alt="Pink tulip bouquet" />
+       </picture>
+     </div>
 
 
-      <div className="login-content">
-        <h1 className="heading1">LOG IN</h1>
+     <div className="signup-content">
+       <h1 className="heading1">SIGN UP</h1>
 
 
-        <p className="paragraph1">
-          Welcome back! Log in to your account.
-        </p>
+       <p className="paragraph1">
+         Create an account to save orders, favorites, and more.
+       </p>
 
 
-        <form className="login-form">
-          <div className="login-field">
-            <label htmlFor="login-email">Email Address</label>
-            <input
-              type="email"
-              id="login-email"
-              placeholder="Enter your email"
-            />
-          </div>
+       <form className="signup-form">
+         <div className="signup-field">
+           <label htmlFor="signup-name">Full Name</label>
+           <input
+             type="text"
+             id="signup-name"
+             placeholder="Enter your full name"
+           />
+         </div>
 
 
-          <div className="login-field">
-            <label htmlFor="login-password">Password</label>
-            <input
-              type="password"
-              id="login-password"
-              placeholder="Enter your password"
-            />
-          </div>
+         <div className="signup-field">
+           <label htmlFor="signup-email">Email Address</label>
+           <input
+             type="email"
+             id="signup-email"
+             placeholder="Enter your email"
+           />
+         </div>
 
 
-          <button type="button" className="yellow-button">
-            LOG IN
-          </button>
-        </form>
+         <div className="signup-field">
+           <label htmlFor="signup-password">Password</label>
+           <input
+             type="password"
+             id="signup-password"
+             placeholder="Enter your password"
+           />
+         </div>
 
 
-        <div className="login-links paragraph1">
-          <Link to="/forgot">Forgot Password?</Link>
+         <div className="signup-field">
+           <label htmlFor="signup-confirm">Confirm Password</label>
+           <input
+             type="password"
+             id="signup-confirm"
+             placeholder="Confirm Password"
+           />
+         </div>
 
 
-          <p>
-            Don't have an account? <Link to="/signup">Sign Up</Link>
-          </p>
-        </div>
-      </div>
-    </div>
-  )
+         <button type="button" className="yellow-button">
+           SIGN UP
+         </button>
+       </form>
+
+
+       <p className="signup-login paragraph1">
+         Already have an account? <Link to="/login">Log In</Link>
+       </p>
+     </div>
+   </div>
+ )
 }
 
 
-export default LogIn
+export default SignUp
 

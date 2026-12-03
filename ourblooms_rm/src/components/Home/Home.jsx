@@ -1,24 +1,64 @@
-import i1 from '../../assets/Logo/Image.png'
-import i2 from '../../assets/Hero/Image.png'
-import i3 from '../../assets/Hero/Image-1.png'
-import i4 from '../../assets/Hero/Image-2.png'
 
 
-function Header() {
-  return (
-    <section className="home-header">
-      <img src={i1} alt="Our Blooms logo" className="home-logo" />
+import Header from './Header'
+import WhatWeDo from './WhatWeDo'
+import Carousel from './Carousel'
+import i1 from '../../assets/About/Image.png'
 
 
-      <picture>
-        <source media="(max-width: 799px)" srcSet={i4} />
-        <source media="(max-width: 1199px)" srcSet={i3} />
-        <img src={i2} alt="Flower arrangement" className="hero-image" />
-      </picture>
-    </section>
-  )
+function Home() {
+ return (
+   <main className="home">
+     <Header />
+
+
+     <section className="who-we-are">
+       <p className="caption1">WHO WE ARE</p>
+
+
+       <h2 className="heading2">
+         We're Our Blooms® and we're here to help you find your floral story.
+       </h2>
+
+
+       <a href="/about" className="yellow-button">
+         ABOUT US
+       </a>
+     </section>
+
+
+     <Carousel />
+
+
+     <WhatWeDo />
+
+
+     <section className="purple-flower">
+       <img src={i1} alt="Purple flowers" />
+     </section>
+
+
+     <section className="work-with-us">
+       <p className="caption1">WORK WITH US</p>
+
+
+       <h2 className="heading2">
+         Discover how we can add a touch of natural beauty to your next event.
+       </h2>
+
+
+       <a href="/about" className="yellow-button">
+         ABOUT US
+       </a>
+     </section>
+   </main>
+ )
 }
 
 
-export default Header
+export default Home
+
+
+
+
 

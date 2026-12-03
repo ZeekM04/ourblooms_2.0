@@ -1,15 +1,12 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Caprasimo&family=Outfit:wght@400;500;600;700&display=swap');
-
-
-
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
 
 body {
   width: 100%;
@@ -18,16 +15,13 @@ body {
   background-color: #ffffff;
 }
 
-
 img {
   max-width: 100%;
 }
 
-
 a {
   text-decoration: none;
 }
-
 
 .display1 {
   font-family: 'Caprasimo', cursive;
@@ -36,14 +30,12 @@ a {
   line-height: 110%;
 }
 
-
 .heading1 {
   font-family: 'Outfit', sans-serif;
   font-size: 32px;
   font-weight: 700;
   line-height: 120%;
 }
-
 
 .heading2 {
   font-family: 'Outfit', sans-serif;
@@ -52,14 +44,12 @@ a {
   line-height: 130%;
 }
 
-
 .heading3 {
   font-family: 'Outfit', sans-serif;
   font-size: 22px;
   font-weight: 600;
   line-height: 130%;
 }
-
 
 .heading4 {
   font-family: 'Outfit', sans-serif;
@@ -68,14 +58,12 @@ a {
   line-height: 140%;
 }
 
-
 .paragraph1 {
   font-family: 'Outfit', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 150%;
 }
-
 
 .paragraph2 {
   font-family: 'Outfit', sans-serif;
@@ -84,27 +72,21 @@ a {
   line-height: 150%;
 }
 
-
 .caption1 {
   font-family: 'Outfit', sans-serif;
   font-size: 12px;
   font-weight: 700;
   line-height: 140%;
-  letter-spacing: 2%;
 }
-
 
 .caption2 {
   font-family: 'Outfit', sans-serif;
   font-size: 10px;
   font-weight: 700;
   line-height: 140%;
-  letter-spacing: 2%;
 }
 
-
 /* DIVIDERS */
-
 
 .divider {
   width: 100%;
@@ -114,9 +96,7 @@ a {
   margin: 20px 0;
 }
 
-
 /* BUTTONS */
-
 
 .yellow-button {
   display: inline-block;
@@ -129,55 +109,45 @@ a {
   text-align: center;
 }
 
-
 /* HOME PAGE */
-
 
 .home {
   width: 100%;
 }
-
 
 .home-header {
   width: 100%;
   position: relative;
 }
 
-
 .home-logo {
   display: block;
   width: 100%;
 }
-
 
 .hero-image {
   display: block;
   width: 100%;
 }
 
-
 .who-we-are {
   padding: 80px 10%;
   text-align: center;
 }
 
-
 .who-we-are .caption1 {
   margin-bottom: 20px;
 }
-
 
 .who-we-are .heading2 {
   max-width: 750px;
   margin: 0 auto 25px;
 }
 
-
 .home-carousel {
   width: 100%;
   overflow: hidden;
 }
-
 
 .carousel-images {
   display: flex;
@@ -185,16 +155,13 @@ a {
   gap: 12px;
 }
 
-
 .carousel-images img {
   width: 20%;
   height: 300px;
   object-fit: cover;
 }
 
-
 /* WHAT WE DO */
-
 
 .what-we-do {
   width: 100%;
@@ -202,19 +169,15 @@ a {
   text-align: center;
 }
 
-
 .what-we-do > .heading1 {
   margin-bottom: 15px;
 }
-
 
 .what-we-do > .paragraph1 {
   margin-bottom: 25px;
 }
 
-
 /* HOME SERVICE CARDS */
-
 
 .what-we-do .service-card {
   width: 100%;
@@ -222,11 +185,9 @@ a {
   text-align: center;
 }
 
-
 .what-we-do .service-card .heading1 {
   margin-bottom: 20px;
 }
-
 
 .what-we-do .service-card img {
   display: block;
@@ -237,20 +198,16 @@ a {
   margin: 0 auto 25px;
 }
 
-
 .what-we-do .service-card h3 {
   margin-bottom: 12px;
 }
-
 
 .what-we-do .service-card .paragraph1 {
   max-width: 500px;
   margin: 0 auto;
 }
 
-
 /* WORK WITH US */
-
 
 .work-with-us {
   width: 100%;
@@ -258,17 +215,14 @@ a {
   text-align: center;
 }
 
-
 .work-with-us .caption1 {
   margin-bottom: 20px;
 }
-
 
 .work-with-us .heading2 {
   max-width: 350px;
   margin: 0 auto 25px;
 }
-
 
 .work-with-us .yellow-button {
   display: inline-block;
@@ -279,15 +233,12 @@ a {
   font-weight: 700;
 }
 
-
 /* PURPLE FLOWER */
-
 
 .purple-flower {
   width: 100%;
   margin-top: 70px;
 }
-
 
 .purple-flower img {
   display: block;
@@ -295,25 +246,20 @@ a {
   height: auto;
 }
 
-
 /* ABOUT PAGE */
-
 
 .about-page {
   width: 100%;
 }
-
 
 .about-title {
   text-align: center;
   padding: 60px 20px;
 }
 
-
 .about-story {
   padding: 40px 10%;
 }
-
 
 .story-top {
   display: flex;
@@ -322,11 +268,9 @@ a {
   margin-bottom: 40px;
 }
 
-
 .story-top .caption1 {
   margin-right: auto;
 }
-
 
 .lily-image {
   width: 180px;
@@ -334,63 +278,67 @@ a {
   object-fit: cover;
 }
 
-
 .about-owner {
   align-self: flex-end;
   margin-bottom: 10px;
 }
 
-
 .about-owner .heading4 {
   margin-top: 5px;
 }
-
 
 .story-heading {
   max-width: 750px;
   margin-bottom: 40px;
 }
 
-
 .flower-section {
   width: 100%;
   margin: 40px 0;
 }
 
-
 .about-flowers {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 15px;
+  width: 100%;
+  margin: 40px auto;
 }
 
-
 .about-flowers img {
+  display: block;
   width: 100%;
-  height: 250px;
+  height: 280px;
   object-fit: cover;
 }
 
-
 .story-content {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
-  margin-top: 40px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto;
+  align-items: start;
 }
 
+.story-content p {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.6;
+}
 
 .about-ending {
   padding: 50px 10%;
   text-align: center;
 }
 
-
 .tulips-section {
   width: 100%;
   margin-bottom: 40px;
 }
-
 
 .tulips-section img {
   width: 100%;
@@ -398,31 +346,25 @@ a {
   object-fit: cover;
 }
 
-
 .about-ending .paragraph2 {
   max-width: 600px;
   margin: 20px auto;
 }
 
-
 /* GALLERY PAGE */
-
 
 .gallery-page {
   width: 100%;
   padding: 35px 4%;
 }
 
-
 .gallery-header {
   margin-bottom: 20px;
 }
 
-
 .gallery-header .heading1 {
   margin-bottom: 10px;
 }
-
 
 .gallery-grid {
   display: grid;
@@ -430,12 +372,10 @@ a {
   gap: 22px 12px;
 }
 
-
 .gallery-card {
   width: 100%;
   min-width: 0;
 }
-
 
 .gallery-card-info {
   display: flex;
@@ -445,18 +385,15 @@ a {
   white-space: nowrap;
 }
 
-
 .gallery-card-info .caption2 {
   font-size: 10px;
   font-weight: 700;
 }
 
-
 .gallery-card-info .heading4 {
   font-size: 9px;
   font-weight: 400;
 }
-
 
 .gallery-card img {
   display: block;
@@ -466,12 +403,10 @@ a {
   border-radius: 12px;
 }
 
-
 .gallery-card picture {
   display: block;
   width: 100%;
 }
-
 
 .gallery-card picture img {
   display: block;
@@ -481,59 +416,74 @@ a {
   border-radius: 12px;
 }
 
-
 /* GALLERY SERVICES */
-
 
 .gallery-services {
   width: 100%;
   margin-top: 70px;
+  text-align: center;
 }
-
 
 .gallery-services > .caption1 {
   margin-bottom: 0;
 }
 
-
 .service-category {
   width: 100%;
   padding: 25px 0;
+  text-align: center;
 }
-
 
 .service-category .heading1 {
   margin-bottom: 20px;
 }
 
+/* CENTER SERVICE IMAGES */
 
-.service-images {
+.gallery-services .service-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
   width: 100%;
-  margin-bottom: 20px;
+  max-width: 1000px;
+  margin: 20px auto;
 }
 
-
-.service-images picture {
+.gallery-services .service-images picture {
   display: block;
-  width: 100%;
+  flex: 0 1 300px;
+  width: 300px;
+  max-width: 100%;
+  height: 280px;
+  margin: 0 auto;
+  overflow: hidden;
 }
 
-
-.service-images img {
+.gallery-services .service-images img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 280px;
+  margin: 0 auto;
   object-fit: cover;
+  object-position: center;
 }
 
+/* ALSO CENTER IMAGES IF THEY ARE NOT INSIDE PICTURE */
+
+.gallery-services .service-images > img {
+  flex: 0 1 300px;
+  width: 300px;
+  max-width: 100%;
+}
 
 .service-category .paragraph1 {
   max-width: 650px;
+  margin: 0 auto;
 }
 
-
 /* FOOTER */
-
 
 .footer {
   width: 100%;
@@ -542,7 +492,6 @@ a {
   color: #ffffff;
 }
 
-
 .footer-content {
   display: flex;
   justify-content: space-between;
@@ -550,39 +499,29 @@ a {
   gap: 30px;
 }
 
-
 .footer a {
   color: #ffffff;
 }
-
 
 .footer-links {
   display: flex;
   gap: 25px;
 }
 
-
 .footer-image {
   display: block;
   width: 100%;
 }
 
-
 /* DESKTOP */
 
-
 @media screen and (min-width: 1200px) {
-
-
-  /* GALLERY HEADER AND GRID */
-
 
   .gallery-page {
     display: grid;
     grid-template-columns: 15% 85%;
     align-items: start;
   }
-
 
   .gallery-header {
     grid-column: 1;
@@ -595,18 +534,15 @@ a {
     align-self: start;
   }
 
-
   .gallery-header .heading1 {
     margin-top: 0;
     margin-bottom: 10px;
     text-align: left;
   }
 
-
   .gallery-header .caption1 {
     text-align: left;
   }
-
 
   .gallery-grid {
     grid-column: 2;
@@ -614,10 +550,6 @@ a {
     width: 100%;
     grid-template-columns: repeat(3, 1fr);
   }
-
-
-  /* GALLERY SERVICES */
-
 
   .gallery-services {
     grid-column: 1 / 3;
@@ -628,7 +560,6 @@ a {
     margin-top: 55px;
   }
 
-
   .gallery-services > .caption1 {
     grid-column: 1;
     grid-row: 1;
@@ -636,269 +567,259 @@ a {
     margin: 0;
   }
 
-
   .gallery-services > .divider,
   .gallery-services > .service-category {
     grid-column: 2;
   }
 
-
   .gallery-services > .divider {
     margin: 10px 0;
   }
 
-
   .service-category {
     padding: 15px 0;
+    text-align: center;
+  }
+
+  .gallery-services .service-images {
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
-
 /* TABLET */
 
-
 @media screen and (max-width: 1199px) {
-
 
   .heading1 {
     font-size: 28px;
   }
 
-
   .heading2 {
     font-size: 24px;
   }
-
 
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-
   .gallery-page {
     padding: 30px 4%;
   }
-
 
   .carousel-images img {
     height: 240px;
   }
 
-
   .about-flowers img {
     height: 220px;
   }
-
 
   .what-we-do {
     padding: 50px 8%;
   }
 
-
   .what-we-do .service-card {
     padding: 25px 0;
   }
-}
 
+  .gallery-services .service-images {
+    max-width: 750px;
+  }
+
+  .gallery-services .service-images picture {
+    flex-basis: 280px;
+    height: 220px;
+  }
+
+  .gallery-services .service-images img {
+    height: 220px;
+  }
+}
 
 /* MOBILE */
 
-
 @media screen and (max-width: 799px) {
-
 
   .display1 {
     font-size: 32px;
   }
 
-
   .heading1 {
     font-size: 24px;
   }
-
 
   .heading2 {
     font-size: 21px;
   }
 
-
   .heading3 {
     font-size: 18px;
   }
-
 
   .heading4 {
     font-size: 14px;
   }
 
-
   .paragraph1 {
     font-size: 14px;
   }
-
 
   .paragraph2 {
     font-size: 12px;
   }
 
-
   .caption1 {
     font-size: 10px;
   }
 
-
   .caption2 {
     font-size: 9px;
   }
-
 
   .who-we-are,
   .work-with-us {
     padding: 50px 7%;
   }
 
-
   .work-with-us .heading2 {
     max-width: 250px;
   }
-
 
   .carousel-images {
     gap: 8px;
   }
 
-
   .carousel-images img {
     height: 160px;
   }
 
-
   /* HOME SERVICES */
-
 
   .what-we-do {
     padding: 45px 7%;
   }
 
-
   .what-we-do .service-card {
     padding: 25px 0;
   }
-
 
   .what-we-do .service-card img {
     width: 65px;
     height: 65px;
   }
 
-
   /* ABOUT */
-
 
   .story-top {
     flex-wrap: wrap;
     gap: 15px;
   }
 
-
   .story-top .caption1 {
     width: 100%;
   }
-
 
   .lily-image {
     width: 140px;
     height: 170px;
   }
 
-
   .about-flowers {
     grid-template-columns: 1fr;
   }
-
 
   .about-flowers img {
     height: 250px;
   }
 
-
   .story-content {
     grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 30px;
+    padding: 0 5px;
   }
 
+  .story-content p {
+    width: 100%;
+    text-align: left;
+  }
 
   .about-story,
   .about-ending {
     padding: 35px 7%;
   }
 
-
   /* GALLERY */
-
 
   .gallery-page {
     display: block;
     padding: 25px 5%;
   }
 
-
   .gallery-header {
     margin-top: 0;
     margin-bottom: 20px;
   }
-
 
   .gallery-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-
   .gallery-card-info {
     gap: 5px;
     margin-bottom: 7px;
   }
 
-
   .gallery-card-info .caption2 {
     font-size: 10px;
   }
-
 
   .gallery-card-info .heading4 {
     font-size: 9px;
   }
 
-
   .gallery-services {
     display: block;
     margin-top: 45px;
+    text-align: center;
   }
-
 
   .service-category {
     padding: 20px 0;
+    text-align: center;
   }
-
 
   .service-category .heading1 {
     font-size: 22px;
   }
 
+  .gallery-services .service-images {
+    justify-content: center;
+    max-width: 450px;
+    margin: 20px auto;
+  }
+
+  .gallery-services .service-images picture {
+    flex-basis: 100%;
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+  }
+
+  .gallery-services .service-images img {
+    height: 250px;
+  }
 
   /* FOOTER */
-
 
   .footer-content {
     flex-direction: column;
     align-items: flex-start;
   }
 
-
   .footer-links {
     flex-wrap: wrap;
   }
 }
-
-
-
