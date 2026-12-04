@@ -1,16 +1,17 @@
-import i1 from '../../assets/Flowers/Image.png'
-import i2 from '../../assets/Flowers/Image-1.png'
-import i3 from '../../assets/Flowers/Image-2.png'
+
+import flower1 from '../../assets/Flowers/Image.png'
+import flower2 from '../../assets/Flowers/Image-1.png'
+import flower3 from '../../assets/Flowers/Image-2.png'
 
 function FlowerSection() {
   return (
-    <div className="flower-section">
+    <section className="flower-section">
       <div className="about-flowers">
-        <img src={i1} alt="Pink flowers" />
-        <img src={i2} alt="Pink peony" />
-        <img src={i3} alt="White flower" />
+        <img src={flower1} alt="Pink flowers" />
+        <img src={flower2} alt="Purple flowers" />
+        <img src={flower3} alt="White flower" />
       </div>
-    </div>
+    </section>
   )
 }
 

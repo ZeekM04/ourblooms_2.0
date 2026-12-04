@@ -1,46 +1,73 @@
+
 import { useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+
+import { useAuth } from '../context/useAuth'
+import { logOut } from '../services/auth'
+
+import hamburger from '../assets/Navbar/hamburger.png'
+import close from '../assets/Navbar/close.png'
+
 import '../styles/Navbar.css'
 
-
-import i1 from '../assets/Navbar/hamburger.png'
-import i2 from '../assets/Navbar/close.png'
-
-
 function Navbar() {
- const [menuOpen, setMenuOpen] = useState(false)
+  const [menuOpen, setMenuOpen] = useState(false)
 
+  const { user, loading } = useAuth()
+  const navigate = useNavigate()
 
- function toggleMenu() {
-   setMenuOpen(!menuOpen)
- }
+  async function handleLogOut() {
+    const { error } = await logOut()
 
+    if (!error) {
+      setMenuOpen(false)
+      navigate('/login')
+    }
+  }
 
- return (
-   <nav className="navbar">
-     <a href="/" className="navbar-logo">
-       Jannat
-     </a>
+  return (
+    <nav className="navbar">
 
+      <Link to="/" className="navbar-logo" onClick={() => setMenuOpen(false)}>
+        Jannat
+      </Link>
 
-     <div className={`navbar-links ${menuOpen ? 'active' : ''}`}>
-       <a href="/" onClick={() => setMenuOpen(false)}>Home</a>
-       <a href="/about" onClick={() => setMenuOpen(false)}>About</a>
-       <a href="/gallery" onClick={() => setMenuOpen(false)}>Gallery</a>
-       <a href="/signup" onClick={() => setMenuOpen(false)}>Sign Up</a>
-     </div>
+      <button
+        className="menu-button"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        <img src={menuOpen ? close : hamburger} alt="Menu" />
+      </button>
 
+      <div className={menuOpen ? 'nav-links active' : 'nav-links'}>
 
-     <button
-       className="menu-button"
-       onClick={toggleMenu}
-       aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-     >
-       <img src={menuOpen ? i2 : i1} alt="" />
-     </button>
-   </nav>
- )
+        <Link to="/" onClick={() => setMenuOpen(false)}>HOME</Link>
+        <Link to="/about" onClick={() => setMenuOpen(false)}>ABOUT</Link>
+        <Link to="/gallery" onClick={() => setMenuOpen(false)}>GALLERY</Link>
+
+        {!loading && (
+          user ? (
+            <>
+              <Link to="/account" onClick={() => setMenuOpen(false)}>
+                ACCOUNT
+              </Link>
+              <button onClick={handleLogOut}>LOG OUT</button>
+            </>
+          ) : (
+            <>
+              <Link to="/login" onClick={() => setMenuOpen(false)}>
+                LOG IN
+              </Link>
+              <Link to="/signup" onClick={() => setMenuOpen(false)}>
+                SIGN UP
+              </Link>
+            </>
+          )
+        )}
+
+      </div>
+    </nav>
+  )
 }
 
-
 export default Navbar
-

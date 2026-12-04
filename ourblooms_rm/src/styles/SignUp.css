@@ -1,157 +1,158 @@
+
+/* SIGN UP PAGE */
+
 .signup-page {
- display: flex;
- align-items: center;
- justify-content: center;
- gap: 25px;
- padding: 55px 40px;
- background-color: #ffffff;
+  width: 100%;
+  min-height: 520px;
+  padding: 40px 5%;
+  display: grid;
+  grid-template-columns: 55% 40%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5%;
+  background-color: #ffffff;
 }
 
-
-.signup-image {
- width: 55%;
+.signup-page .auth-image {
+  width: 100%;
 }
 
-
-.signup-image picture {
- display: block;
- width: 100%;
+.signup-page .auth-image picture,
+.signup-page .auth-image img {
+  display: block;
+  width: 100%;
 }
 
-
-.signup-image img {
- display: block;
- width: 100%;
- height: 480px;
- object-fit: cover;
- border-radius: 15px;
+.signup-page .auth-image img {
+  border-radius: 16px;
 }
 
-
-.signup-content {
- width: 35%;
- max-width: 400px;
+.signup-page .auth-content {
+  width: 100%;
+  max-width: 420px;
 }
 
-
-.signup-content h1 {
- margin-bottom: 5px;
+.signup-page .auth-content h1 {
+  margin-bottom: 8px;
 }
 
-
-.signup-content > p {
- margin-bottom: 25px;
+.signup-page .auth-content > p {
+  margin-bottom: 25px;
 }
 
-
-.signup-form {
- display: flex;
- flex-direction: column;
- gap: 18px;
+.signup-page .auth-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
 }
 
-
-.signup-field {
- display: flex;
- flex-direction: column;
- gap: 7px;
+.signup-page .auth-field {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
 }
 
-
-.signup-field label {
- font-family: 'Outfit', sans-serif;
- font-size: 14px;
- font-weight: 700;
+.signup-page .auth-field label {
+  font-size: 12px;
+  font-weight: 400;
 }
 
-
-.signup-field input {
- width: 100%;
- height: 42px;
- padding: 0 10px;
- border: 1px solid #bdbdbd;
- border-radius: 6px;
- background-color: #ffffff;
- font-family: 'Outfit', sans-serif;
- font-size: 16px;
- font-weight: 400;
+.signup-page .auth-field input {
+  width: 100%;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #bdbdbd;
+  border-radius: 6px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 12px;
 }
 
-
-.signup-field input:focus {
- outline: none;
- border-color: #d17d98;
+.signup-page .auth-field input:focus {
+  outline: none;
+  border-color: #d17d98;
 }
 
-
-.signup-login {
- margin-top: 12px;
- text-align: center;
+.signup-page .auth-form .yellow-button {
+  width: 100%;
+  margin-top: 0;
+  border-radius: 2px;
+  background-color: #ffc400;
+  padding: 10px;
 }
 
-
-.signup-login a {
- color: #d17d98;
- text-decoration: none;
+.signup-page .auth-link {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 12px;
 }
 
-
-@media (max-width: 1199px) {
- .signup-page {
-   flex-direction: column;
-   gap: 18px;
-   padding: 30px 40px;
- }
-
-
- .signup-image {
-   width: 100%;
-   max-width: 600px;
- }
-
-
- .signup-image img {
-   height: 150px;
- }
-
-
- .signup-content {
-   width: 65%;
-   max-width: 500px;
-   text-align: center;
- }
-
-
- .signup-form {
-   text-align: left;
- }
+.signup-page .auth-link a {
+  color: #302923;
 }
 
+/* TABLET */
+
+@media (min-width: 800px) and (max-width: 1199px) {
+  .signup-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 25px 7%;
+  }
+
+  .signup-page .auth-image {
+    width: 55%;
+  }
+
+  .signup-page .auth-content {
+    width: 65%;
+    max-width: 600px;
+    text-align: center;
+  }
+
+  .signup-page .auth-content > p {
+    margin-bottom: 25px;
+  }
+
+  .signup-page .auth-form {
+    text-align: left;
+    gap: 22px;
+  }
+}
+
+/* MOBILE */
 
 @media (max-width: 799px) {
- .signup-page {
-   padding: 20px;
-   gap: 18px;
- }
+  .signup-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 15px 7%;
+  }
 
+  .signup-page .auth-image {
+    width: 100%;
+  }
 
- .signup-image img {
-   height: 120px;
- }
+  .signup-page .auth-content {
+    width: 100%;
+    max-width: 420px;
+  }
 
+  .signup-page .auth-content h1,
+  .signup-page .auth-content > p {
+    text-align: center;
+  }
 
- .signup-content {
-   width: 100%;
- }
+  .signup-page .auth-content > p {
+    margin-bottom: 20px;
+  }
 
-
- .signup-content h1 {
-   font-size: 36px;
- }
-
-
- .signup-form {
-   gap: 16px;
- }
+  .signup-page .auth-form {
+    gap: 20px;
+  }
 }
-

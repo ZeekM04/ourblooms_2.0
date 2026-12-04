@@ -1,26 +1,22 @@
-import i1 from '../../assets/Carousel/Image-1.png'
-import i2 from '../../assets/Carousel/Image-2.png'
-import i3 from '../../assets/Carousel/Image-3.png'
-import i4 from '../../assets/Carousel/Image-4.png'
-import i5 from '../../assets/Carousel/Image-5.png'
 
+import image1 from '../../assets/Carousel/Image-1.png'
+import image2 from '../../assets/Carousel/Image-2.png'
+import image3 from '../../assets/Carousel/Image-3.png'
+import image4 from '../../assets/Carousel/Image-4.png'
+import image5 from '../../assets/Carousel/Image-5.png'
 
 function Carousel() {
- return (
-   <section className="home-carousel">
-     <div className="carousel-images">
-       <img src={i1} alt="Flower arrangement 1" />
-       <img src={i2} alt="Flower arrangement 2" />
-       <img src={i3} alt="Flower arrangement 3" />
-       <img src={i4} alt="Flower arrangement 4" />
-       <img src={i5} alt="Flower arrangement 5" />
-     </div>
-   </section>
- )
+  return (
+    <div className="flower-carousel">
+      <div className="flower-carousel-track">
+        <img src={image1} alt="Flowers" />
+        <img src={image2} alt="Flowers" />
+        <img src={image3} alt="Flowers" />
+        <img src={image4} alt="Flowers" />
+        <img src={image5} alt="Flowers" />
+      </div>
+    </div>
+  )
 }
 
-
 export default Carousel
-
-
-

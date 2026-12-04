@@ -8,16 +8,16 @@ import Home from './components/Home/Home'
 import About from './components/About/About'
 import Gallery from './components/Gallery/Gallery'
 
-import SignUp from './components/SignUp/SignUp'
-import LogIn from './components/LogIn/LogIn'
-import Forgot from './components/Forgot/Forgot'
+import SignUp from './components/Page/SignUp'
+import LogIn from './components/Page/LogIn'
+import Forgot from './components/Page/Forgot'
+import Reset from './components/Page/Reset'
+import Account from './components/Page/Account'
 
-import './App.css'
+import { AuthProvider } from './context/AuthContext'
 
-function AppContent() {
+function Pages() {
   const location = useLocation()
-
-  const hideFooter = ['/signup', '/login', '/forgot'].includes(location.pathname)
 
   return (
     <>
@@ -27,21 +27,29 @@ function AppContent() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/gallery" element={<Gallery />} />
+
         <Route path="/signup" element={<SignUp />} />
         <Route path="/login" element={<LogIn />} />
-        <Route path="/forgot" element={<Forgot />} />
+        <Route path="/forgot-password" element={<Forgot />} />
+        <Route path="/reset-password" element={<Reset />} />
+        <Route path="/account" element={<Account />} />
       </Routes>
 
-      {!hideFooter && <Footer />}
+      {location.pathname !== '/login' &&
+       location.pathname !== '/signup' &&
+       location.pathname !== '/forgot-password' &&
+       location.pathname !== '/reset-password' && <Footer />}
     </>
   )
 }
 
 function App() {
   return (
-    <BrowserRouter>
-      <AppContent />
-    </BrowserRouter>
+    <AuthProvider>
+      <BrowserRouter>
+        <Pages />
+      </BrowserRouter>
+    </AuthProvider>
   )
 }
 

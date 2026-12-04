@@ -86,8 +86,6 @@ a {
   line-height: 140%;
 }
 
-/* DIVIDERS */
-
 .divider {
   width: 100%;
   height: 1px;
@@ -95,8 +93,6 @@ a {
   background-color: #595959;
   margin: 20px 0;
 }
-
-/* BUTTONS */
 
 .yellow-button {
   display: inline-block;
@@ -107,659 +103,681 @@ a {
   font-size: 12px;
   font-weight: 700;
   text-align: center;
+  border: none;
+  cursor: pointer;
+}
+
+.yellow-button:hover {
+  background-color: #e8c344;
 }
 
 /* HOME PAGE */
 
-.home {
+.home-page {
   width: 100%;
+  background-color: #ffffff;
+  color: #302923;
+  overflow: hidden;
 }
 
-.home-header {
+.home-hero {
   width: 100%;
-  position: relative;
+  padding: 25px 7% 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .home-logo {
   display: block;
-  width: 100%;
-}
-
-.hero-image {
-  display: block;
-  width: 100%;
-}
-
-.who-we-are {
-  padding: 80px 10%;
-  text-align: center;
-}
-
-.who-we-are .caption1 {
-  margin-bottom: 20px;
-}
-
-.who-we-are .heading2 {
-  max-width: 750px;
+  width: 180px;
+  height: auto;
+  object-fit: contain;
   margin: 0 auto 25px;
 }
 
-.home-carousel {
+.home-hero-image {
+  display: block;
   width: 100%;
+  height: 390px;
   overflow: hidden;
+  border-radius: 18px;
 }
 
-.carousel-images {
-  display: flex;
+.home-hero-image img {
+  display: block;
   width: 100%;
-  gap: 12px;
-}
-
-.carousel-images img {
-  width: 20%;
-  height: 300px;
+  height: 100%;
   object-fit: cover;
 }
 
-/* WHAT WE DO */
-
-.what-we-do {
-  width: 100%;
-  padding: 70px 8%;
-  text-align: center;
-}
-
-.what-we-do > .heading1 {
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
   margin-bottom: 15px;
 }
 
-.what-we-do > .paragraph1 {
-  margin-bottom: 25px;
-}
-
-/* HOME SERVICE CARDS */
-
-.what-we-do .service-card {
-  width: 100%;
-  padding: 25px 0;
+.who-we-are {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 0 25px;
   text-align: center;
 }
 
-.what-we-do .service-card .heading1 {
+.who-we-are h2 {
+  font-size: 23px;
+  line-height: 1.25;
+  font-weight: 700;
   margin-bottom: 20px;
 }
 
-.what-we-do .service-card img {
-  display: block;
-  width: 65px;
-  height: 65px;
-  object-fit: cover;
-  border-radius: 12px;
-  margin: 0 auto 25px;
+.flower-carousel {
+  width: 100%;
+  overflow: hidden;
+  padding: 15px 0 35px;
 }
 
-.what-we-do .service-card h3 {
+.flower-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: max-content;
+}
+
+.flower-carousel-track img {
+  width: 220px;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.what-we-do {
+  width: 100%;
+  padding: 25px 6%;
+}
+
+.what-we-do-heading {
+  text-align: center;
+  padding: 20px 0 35px;
+  border-bottom: 1px solid #bdbdbd;
+}
+
+.what-we-do-heading h2 {
+  font-size: 30px;
   margin-bottom: 12px;
 }
 
-.what-we-do .service-card .paragraph1 {
-  max-width: 500px;
-  margin: 0 auto;
+.what-we-do-heading p {
+  font-size: 12px;
 }
 
-/* WORK WITH US */
-
-.work-with-us {
+.services-list {
   width: 100%;
-  padding: 80px 10%;
+}
+
+.service-card {
+  min-height: 300px;
+  padding: 35px 15px;
+  border-bottom: 1px solid #bdbdbd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
 }
 
-.work-with-us .caption1 {
-  margin-bottom: 20px;
+.service-card h3 {
+  font-size: 25px;
+  margin-bottom: 30px;
 }
 
-.work-with-us .heading2 {
-  max-width: 350px;
-  margin: 0 auto 25px;
+.service-card img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 35px;
 }
 
-.work-with-us .yellow-button {
-  display: inline-block;
-  background-color: #f4d35e;
-  color: #302923;
-  padding: 8px 18px;
-  font-size: 10px;
-  font-weight: 700;
+.service-card h2 {
+  font-size: 25px;
+  line-height: 1.2;
+  margin-bottom: 12px;
 }
 
-/* PURPLE FLOWER */
+.service-card p {
+  max-width: 420px;
+  font-size: 12px;
+  line-height: 1.6;
+}
 
-.purple-flower {
+.work-with-us {
   width: 100%;
-  margin-top: 70px;
+  padding: 35px 7%;
 }
 
-.purple-flower img {
+.work-with-us-image {
   display: block;
   width: 100%;
-  height: auto;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.work-with-us-content {
+  max-width: 450px;
+  margin: 35px auto;
+  text-align: center;
+}
+
+.work-with-us-content h2 {
+  font-size: 23px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 20px;
 }
 
 /* ABOUT PAGE */
 
 .about-page {
   width: 100%;
+  background-color: #ffffff;
+  color: #222222;
+  overflow: hidden;
 }
 
-.about-title {
-  text-align: center;
-  padding: 60px 20px;
+.about-main-title {
+  padding: 35px 7%;
+  font-family: 'Caprasimo', cursive;
+  font-size: 65px;
+  text-align: left;
 }
 
 .about-story {
-  padding: 40px 10%;
+  width: 100%;
+  padding: 40px 8%;
 }
 
-.story-top {
+.about-story-top {
   display: flex;
+  flex-direction: row;
   align-items: center;
-  gap: 25px;
-  margin-bottom: 40px;
+  justify-content: center;
+  gap: 35px;
+  text-align: left;
 }
 
-.story-top .caption1 {
-  margin-right: auto;
+.about-label {
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 20px;
 }
 
-.lily-image {
-  width: 180px;
-  height: 220px;
+.about-owner-image {
+  width: 260px;
+  height: 310px;
   object-fit: cover;
+  border-radius: 12px;
 }
 
 .about-owner {
-  align-self: flex-end;
-  margin-bottom: 10px;
+  margin-top: 15px;
+  text-align: left;
 }
 
-.about-owner .heading4 {
+.about-owner h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.about-owner p {
+  font-size: 14px;
   margin-top: 5px;
 }
 
-.story-heading {
-  max-width: 750px;
-  margin-bottom: 40px;
+.about-intro {
+  max-width: 850px;
+  margin: 45px auto 30px;
+  text-align: center;
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+.about-story-text {
+  width: 100%;
+  max-width: 1100px;
+  margin: 35px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-story-text p {
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
 }
 
 .flower-section {
   width: 100%;
-  margin: 40px 0;
+  padding: 35px 7%;
 }
 
 .about-flowers {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 15px;
   width: 100%;
-  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
 }
 
 .about-flowers img {
   display: block;
   width: 100%;
-  height: 280px;
+  height: 230px;
   object-fit: cover;
-}
-
-.story-content {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 40px;
-  width: 100%;
-  max-width: 1100px;
-  margin: 40px auto;
-  align-items: start;
-}
-
-.story-content p {
-  width: 100%;
-  margin: 0;
-  text-align: left;
-  font-size: 16px;
-  line-height: 1.6;
+  border-radius: 12px;
 }
 
 .about-ending {
-  padding: 50px 10%;
+  width: 100%;
+  padding: 20px 7% 40px;
+}
+
+.about-tulip-image {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about-ending-content {
+  max-width: 650px;
+  margin: 30px auto;
   text-align: center;
 }
 
-.tulips-section {
-  width: 100%;
-  margin-bottom: 40px;
-}
-
-.tulips-section img {
-  width: 100%;
-  max-height: 450px;
-  object-fit: cover;
-}
-
-.about-ending .paragraph2 {
-  max-width: 600px;
-  margin: 20px auto;
+.about-ending-content p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
 }
 
 /* GALLERY PAGE */
 
 .gallery-page {
   width: 100%;
-  padding: 35px 4%;
+  padding: 30px 6%;
+  background-color: #ffffff;
+  color: #222222;
 }
 
 .gallery-header {
-  margin-bottom: 20px;
+  padding: 20px 0 35px;
 }
 
-.gallery-header .heading1 {
-  margin-bottom: 10px;
+.gallery-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.gallery-products {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  padding-bottom: 40px;
+  border-bottom: 2px dotted #bdbdbd;
+}
+
+.gallery-category {
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.5;
 }
 
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 22px 12px;
+  gap: 25px 15px;
 }
 
 .gallery-card {
   width: 100%;
-  min-width: 0;
 }
 
-.gallery-card-info {
+.gallery-card-title {
   display: flex;
   align-items: center;
   gap: 5px;
-  margin-bottom: 8px;
-  white-space: nowrap;
+  margin-bottom: 10px;
 }
 
-.gallery-card-info .caption2 {
+.gallery-card-title h2 {
   font-size: 10px;
   font-weight: 700;
 }
 
-.gallery-card-info .heading4 {
+.gallery-card-title p {
   font-size: 9px;
-  font-weight: 400;
 }
 
 .gallery-card img {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  height: 180px;
   object-fit: cover;
-  border-radius: 12px;
-}
-
-.gallery-card picture {
-  display: block;
-  width: 100%;
-}
-
-.gallery-card picture img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 12px;
+  border-radius: 15px;
 }
 
 /* GALLERY SERVICES */
 
 .gallery-services {
   width: 100%;
-  margin-top: 70px;
-  text-align: center;
+  padding: 40px 7%;
 }
 
-.gallery-services > .caption1 {
-  margin-bottom: 0;
-}
-
-.service-category {
-  width: 100%;
+.gallery-service {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
   padding: 25px 0;
-  text-align: center;
+  border-bottom: 1px solid #bdbdbd;
 }
 
-.service-category .heading1 {
-  margin-bottom: 20px;
+.gallery-service h2 {
+  font-size: 25px;
+  line-height: 1.1;
+  margin-bottom: 15px;
 }
 
-/* CENTER SERVICE IMAGES */
-
-.gallery-services .service-images {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 15px;
-  width: 100%;
-  max-width: 1000px;
-  margin: 20px auto;
+.gallery-service p {
+  max-width: 350px;
+  font-size: 12px;
+  line-height: 1.6;
 }
 
-.gallery-services .service-images picture {
-  display: block;
-  flex: 0 1 300px;
-  width: 300px;
-  max-width: 100%;
-  height: 280px;
-  margin: 0 auto;
-  overflow: hidden;
-}
-
-.gallery-services .service-images img {
+.gallery-service picture {
   display: block;
   width: 100%;
-  height: 280px;
-  margin: 0 auto;
+}
+
+.gallery-service img {
+  display: block;
+  width: 100%;
+  height: 190px;
   object-fit: cover;
-  object-position: center;
+  border-radius: 12px;
 }
 
-/* ALSO CENTER IMAGES IF THEY ARE NOT INSIDE PICTURE */
+/* GALLERY WORK WITH US */
 
-.gallery-services .service-images > img {
-  flex: 0 1 300px;
-  width: 300px;
-  max-width: 100%;
+.gallery-work {
+  max-width: 400px;
+  margin: 45px auto;
+  text-align: center;
+  padding: 35px 20px;
 }
 
-.service-category .paragraph1 {
-  max-width: 650px;
-  margin: 0 auto;
-}
-
-/* FOOTER */
-
-.footer {
-  width: 100%;
-  padding: 40px 8%;
-  background-color: #302923;
-  color: #ffffff;
-}
-
-.footer-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 30px;
-}
-
-.footer a {
-  color: #ffffff;
-}
-
-.footer-links {
-  display: flex;
-  gap: 25px;
-}
-
-.footer-image {
-  display: block;
-  width: 100%;
-}
-
-/* DESKTOP */
-
-@media screen and (min-width: 1200px) {
-
-  .gallery-page {
-    display: grid;
-    grid-template-columns: 15% 85%;
-    align-items: start;
-  }
-
-  .gallery-header {
-    grid-column: 1;
-    grid-row: 1;
-    width: 100%;
-    margin-top: -6px;
-    margin-bottom: 0;
-    padding-top: 0;
-    text-align: left;
-    align-self: start;
-  }
-
-  .gallery-header .heading1 {
-    margin-top: 0;
-    margin-bottom: 10px;
-    text-align: left;
-  }
-
-  .gallery-header .caption1 {
-    text-align: left;
-  }
-
-  .gallery-grid {
-    grid-column: 2;
-    grid-row: 1;
-    width: 100%;
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .gallery-services {
-    grid-column: 1 / 3;
-    grid-row: 2;
-    display: grid;
-    grid-template-columns: 15% 85%;
-    align-items: start;
-    margin-top: 55px;
-  }
-
-  .gallery-services > .caption1 {
-    grid-column: 1;
-    grid-row: 1;
-    text-align: left;
-    margin: 0;
-  }
-
-  .gallery-services > .divider,
-  .gallery-services > .service-category {
-    grid-column: 2;
-  }
-
-  .gallery-services > .divider {
-    margin: 10px 0;
-  }
-
-  .service-category {
-    padding: 15px 0;
-    text-align: center;
-  }
-
-  .gallery-services .service-images {
-    margin-left: auto;
-    margin-right: auto;
-  }
+.gallery-work h2 {
+  font-size: 22px;
+  line-height: 1.3;
+  margin-bottom: 25px;
 }
 
 /* TABLET */
 
-@media screen and (max-width: 1199px) {
-
-  .heading1 {
-    font-size: 28px;
+@media (min-width: 800px) and (max-width: 1279px) {
+  .home-hero {
+    padding: 25px 6% 0;
   }
 
-  .heading2 {
-    font-size: 24px;
+  .home-logo {
+    width: 160px;
+  }
+
+  .home-hero-image {
+    height: 295px;
+  }
+
+  .who-we-are {
+    max-width: 500px;
+    margin: 55px auto;
+  }
+
+  .flower-carousel-track img {
+    width: 155px;
+    height: 155px;
+  }
+
+  .service-card {
+    min-height: 280px;
+  }
+
+  .work-with-us-image {
+    height: 250px;
+  }
+
+  .about-main-title {
+    font-size: 55px;
+  }
+
+  .about-story {
+    padding: 35px 6%;
+  }
+
+  .about-intro {
+    font-size: 26px;
+  }
+
+  .about-owner-image {
+    width: 220px;
+    height: 260px;
+  }
+
+  .about-story-text {
+    gap: 25px;
+  }
+
+  .about-flowers img {
+    height: 210px;
+  }
+
+  .about-tulip-image {
+    height: 280px;
   }
 
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .gallery-page {
-    padding: 30px 4%;
+  .gallery-card img {
+    height: 190px;
   }
 
-  .carousel-images img {
-    height: 240px;
-  }
-
-  .about-flowers img {
-    height: 220px;
-  }
-
-  .what-we-do {
-    padding: 50px 8%;
-  }
-
-  .what-we-do .service-card {
-    padding: 25px 0;
-  }
-
-  .gallery-services .service-images {
-    max-width: 750px;
-  }
-
-  .gallery-services .service-images picture {
-    flex-basis: 280px;
-    height: 220px;
-  }
-
-  .gallery-services .service-images img {
-    height: 220px;
+  .gallery-service h2 {
+    font-size: 22px;
   }
 }
 
 /* MOBILE */
 
-@media screen and (max-width: 799px) {
-
-  .display1 {
-    font-size: 32px;
+@media (max-width: 799px) {
+  .home-hero {
+    padding: 20px 20px 0;
   }
 
-  .heading1 {
-    font-size: 24px;
+  .home-logo {
+    width: 130px;
+    margin-bottom: 20px;
   }
 
-  .heading2 {
-    font-size: 21px;
+  .home-hero-image {
+    height: 295px;
+    border-radius: 15px;
   }
 
-  .heading3 {
-    font-size: 18px;
+  .who-we-are {
+    max-width: 300px;
+    margin: 55px auto;
+    padding: 0 15px;
   }
 
-  .heading4 {
-    font-size: 14px;
+  .who-we-are h2,
+  .work-with-us-content h2 {
+    font-size: 17px;
   }
 
-  .paragraph1 {
-    font-size: 14px;
+  .flower-carousel {
+    padding: 10px 0 25px;
   }
 
-  .paragraph2 {
-    font-size: 12px;
-  }
-
-  .caption1 {
-    font-size: 10px;
-  }
-
-  .caption2 {
-    font-size: 9px;
-  }
-
-  .who-we-are,
-  .work-with-us {
-    padding: 50px 7%;
-  }
-
-  .work-with-us .heading2 {
-    max-width: 250px;
-  }
-
-  .carousel-images {
+  .flower-carousel-track {
     gap: 8px;
   }
 
-  .carousel-images img {
-    height: 160px;
+  .flower-carousel-track img {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
   }
-
-  /* HOME SERVICES */
 
   .what-we-do {
-    padding: 45px 7%;
+    padding: 15px 25px;
   }
 
-  .what-we-do .service-card {
-    padding: 25px 0;
+  .what-we-do-heading h2 {
+    font-size: 22px;
   }
 
-  .what-we-do .service-card img {
-    width: 65px;
-    height: 65px;
+  .what-we-do-heading p {
+    font-size: 10px;
   }
 
-  /* ABOUT */
+  .service-card {
+    min-height: 280px;
+    padding: 30px 10px;
+  }
 
-  .story-top {
-    flex-wrap: wrap;
+  .service-card h3 {
+    font-size: 21px;
+    margin-bottom: 25px;
+  }
+
+  .service-card img {
+    width: 75px;
+    height: 75px;
+    margin-bottom: 30px;
+  }
+
+  .service-card h2 {
+    max-width: 230px;
+    font-size: 19px;
+  }
+
+  .service-card p {
+    max-width: 240px;
+    font-size: 10px;
+  }
+
+  .work-with-us {
+    padding: 25px 20px;
+  }
+
+  .work-with-us-image {
+    height: 220px;
+  }
+
+  .work-with-us-content {
+    margin: 30px auto;
+  }
+
+  .about-main-title {
+    padding: 25px 20px;
+    font-size: 38px;
+  }
+
+  .about-story {
+    padding: 30px 20px;
+  }
+
+  .about-story-top {
+    flex-direction: column;
+    align-items: flex-start;
     gap: 15px;
   }
 
-  .story-top .caption1 {
+  .about-owner-image {
     width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: cover;
   }
 
-  .lily-image {
-    width: 140px;
-    height: 170px;
+  .about-owner {
+    margin-top: 10px;
+  }
+
+  .about-intro {
+    margin: 35px auto 25px;
+    font-size: 22px;
+  }
+
+  .about-story-text {
+    flex-direction: column;
+    gap: 18px;
+    margin: 30px auto;
+  }
+
+  .about-story-text p {
+    font-size: 13px;
+  }
+
+  .flower-section {
+    padding: 25px 20px;
   }
 
   .about-flowers {
     grid-template-columns: 1fr;
+    gap: 15px;
   }
 
   .about-flowers img {
-    height: 250px;
+    height: 230px;
   }
 
-  .story-content {
-    grid-template-columns: 1fr;
-    gap: 25px;
-    margin-top: 30px;
-    padding: 0 5px;
-  }
-
-  .story-content p {
-    width: 100%;
-    text-align: left;
-  }
-
-  .about-story,
   .about-ending {
-    padding: 35px 7%;
+    padding: 20px;
   }
 
-  /* GALLERY */
+  .about-tulip-image {
+    height: 220px;
+  }
+
+  .about-ending-content {
+    margin: 30px auto;
+  }
 
   .gallery-page {
-    display: block;
-    padding: 25px 5%;
+    padding: 20px;
   }
 
   .gallery-header {
-    margin-top: 0;
-    margin-bottom: 20px;
+    padding: 20px 0 30px;
+  }
+
+  .gallery-header h1 {
+    font-size: 25px;
+  }
+
+  .gallery-products {
+    display: block;
+  }
+
+  .gallery-category {
+    margin-bottom: 25px;
   }
 
   .gallery-grid {
@@ -767,59 +785,42 @@ a {
     gap: 20px;
   }
 
-  .gallery-card-info {
-    gap: 5px;
-    margin-bottom: 7px;
+  .gallery-card-title h2 {
+    font-size: 11px;
   }
 
-  .gallery-card-info .caption2 {
+  .gallery-card-title p {
     font-size: 10px;
   }
 
-  .gallery-card-info .heading4 {
-    font-size: 9px;
+  .gallery-card img {
+    height: 180px;
   }
 
   .gallery-services {
-    display: block;
-    margin-top: 45px;
-    text-align: center;
+    padding: 25px 0;
   }
 
-  .service-category {
+  .gallery-service {
+    grid-template-columns: 1fr;
+    gap: 15px;
     padding: 20px 0;
-    text-align: center;
   }
 
-  .service-category .heading1 {
+  .gallery-service h2 {
     font-size: 22px;
   }
 
-  .gallery-services .service-images {
-    justify-content: center;
-    max-width: 450px;
-    margin: 20px auto;
-  }
-
-  .gallery-services .service-images picture {
-    flex-basis: 100%;
+  .gallery-service img {
+    height: auto;
     width: 100%;
-    max-width: 400px;
-    height: 250px;
   }
 
-  .gallery-services .service-images img {
-    height: 250px;
+  .gallery-work {
+    margin: 30px auto;
   }
 
-  /* FOOTER */
-
-  .footer-content {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .footer-links {
-    flex-wrap: wrap;
+  .gallery-work h2 {
+    font-size: 19px;
   }
 }

@@ -1,20 +1,12 @@
-import i2 from '../assets/Footer/Image-1.png'
-import i3 from '../assets/Footer/Image-2.png'
-
+import '../styles/Footer.css'
+import footerImage from '../assets/Footer/Image.png'
 
 function Footer() {
- return (
-   <footer className="site-footer">
-     <picture>
-       <source media="(max-width: 1199px)" srcSet={i3} />
-       <img src={i2} alt="Our Blooms footer" className="footer-image" />
-     </picture>
-   </footer>
- )
+  return (
+    <footer className="footer">
+      <img src={footerImage} alt="Our Blooms footer" />
+    </footer>
+  )
 }
 
-
 export default Footer
-
-
-

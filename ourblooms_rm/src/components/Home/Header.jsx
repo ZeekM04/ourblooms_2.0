@@ -1,26 +1,25 @@
-import i1 from '../../assets/Logo/Image.png'
-import i2 from '../../assets/Hero/Image.png'
-import i3 from '../../assets/Hero/Image-1.png'
-import i4 from '../../assets/Hero/Image-2.png'
 
+import logo from '../../assets/Logo/Image.png'
+import hero from '../../assets/Hero/Image.png'
 
 function Header() {
- return (
-   <section className="home-header">
-     <img src={i1} alt="Our Blooms logo" className="home-logo" />
+  return (
+    <section className="home-hero">
 
+      <img
+        className="home-logo"
+        src={logo}
+        alt="Our Blooms"
+      />
 
-     <picture>
-       <source media="(max-width: 799px)" srcSet={i4} />
-       <source media="(max-width: 1199px)" srcSet={i3} />
-       <img src={i2} alt="Flower arrangement" className="hero-image" />
-     </picture>
-   </section>
- )
+      <img
+        className="home-hero-image"
+        src={hero}
+        alt="Our Blooms flower"
+      />
+
+    </section>
+  )
 }
 
-
 export default Header
-
-
-
