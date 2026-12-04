@@ -7,11 +7,8 @@ import { updatePassword } from '../../services/auth'
 import '../../styles/Auth.css'
 
 function Reset() {
-  const [validLink, setValidLink] = useState(() => {
-    const hash = window.location.hash
-    const search = new URLSearchParams(window.location.search)
-    return hash.includes('type=recovery') || search.has('code')
-  })
+  const [validLink, setValidLink] = useState(false)
+  const [checking, setChecking] = useState(true)
   const [password, setPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
   const [message, setMessage] = useState('')
@@ -20,11 +17,20 @@ function Reset() {
   const navigate = useNavigate()
 
   useEffect(() => {
+    const hash = window.location.hash
+    const search = new URLSearchParams(window.location.search)
+
+    if (hash.includes('type=recovery') || search.has('code')) {
+      setValidLink(true)
+    }
+
     const { data } = supabase.auth.onAuthStateChange((event) => {
       if (event === 'PASSWORD_RECOVERY') {
         setValidLink(true)
       }
     })
+
+    setChecking(false)
 
     return () => {
       data.subscription.unsubscribe()
@@ -61,6 +67,10 @@ function Reset() {
     setTimeout(() => {
       navigate('/login')
     }, 2000)
+  }
+
+  if (checking) {
+    return <p>Checking your reset link...</p>
   }
 
   if (!validLink) {
