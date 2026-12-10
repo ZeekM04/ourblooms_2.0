@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
 
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
@@ -11,45 +11,24 @@ import Gallery from './components/Gallery/Gallery'
 import SignUp from './components/Page/SignUp'
 import LogIn from './components/Page/LogIn'
 import Forgot from './components/Page/Forgot'
-import Reset from './components/Page/Reset'
-import Account from './components/Page/Account'
 
-import { AuthProvider } from './context/AuthContext'
+import './App.css'
 
-function Pages() {
-  const location = useLocation()
-
+function App() {
   return (
     <>
       <Navbar />
 
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/gallery" element={<Gallery />} />
+        <Route path="/" element={<><Home /><Footer /></>} />
+        <Route path="/about" element={<><About /><Footer /></>} />
+        <Route path="/gallery" element={<><Gallery /><Footer /></>} />
 
         <Route path="/signup" element={<SignUp />} />
         <Route path="/login" element={<LogIn />} />
         <Route path="/forgot-password" element={<Forgot />} />
-        <Route path="/reset-password" element={<Reset />} />
-        <Route path="/account" element={<Account />} />
       </Routes>
-
-      {location.pathname !== '/login' &&
-       location.pathname !== '/signup' &&
-       location.pathname !== '/forgot-password' &&
-       location.pathname !== '/reset-password' && <Footer />}
     </>
-  )
-}
-
-function App() {
-  return (
-    <AuthProvider>
-      <BrowserRouter>
-        <Pages />
-      </BrowserRouter>
-    </AuthProvider>
   )
 }
 

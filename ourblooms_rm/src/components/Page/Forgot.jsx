@@ -1,76 +1,40 @@
-
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
-
-import desktopImage from '../../assets/Forgot/Image.png'
-import tabletImage from '../../assets/Forgot/Image-1.png'
-import mobileImage from '../../assets/Forgot/Image-2.png'
-
-import { sendPasswordReset } from '../../services/auth'
-import '../../styles/Auth.css'
+import forgotImage from '../../assets/Forgot/Image.png'
+ import '../../styles/Forgot.css'
 
 function Forgot() {
-  const [email, setEmail] = useState('')
-  const [message, setMessage] = useState('')
-  const [loading, setLoading] = useState(false)
-
-  async function handleSubmit(e) {
-    e.preventDefault()
-    setLoading(true)
-
-    await sendPasswordReset(email)
-
-    setLoading(false)
-    setMessage(
-      'If an account exists for that email, we sent a reset link.'
-    )
-  }
-
   return (
-    <div className="auth-page forgot-page">
+    <main className="forgot-page">
+
       <div className="auth-image">
-        <picture>
-          <source media="(max-width: 799px)" srcSet={mobileImage} />
-          <source media="(max-width: 1199px)" srcSet={tabletImage} />
-          <img src={desktopImage} alt="Pink peony flowers" />
-        </picture>
+        <img src={forgotImage} alt="Pink peony flowers" />
       </div>
 
       <div className="auth-content">
         <h1 className="heading1">FORGOT PASSWORD?</h1>
 
         <p className="paragraph2">
-          Enter your email to receive a password reset link.
+          Enter your email and we'll send you a link to reset your password.
         </p>
 
-        <form className="auth-form" onSubmit={handleSubmit}>
+        <form className="auth-form" onSubmit={(e) => e.preventDefault()}>
+
           <div className="auth-field">
             <label>Email</label>
-            <input
-              type="email"
-              placeholder="Enter your email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              required
-            />
+            <input type="email" placeholder="Enter your email" required />
           </div>
 
-          {message && <p>{message}</p>}
-
-          <button
-            className="yellow-button"
-            type="submit"
-            disabled={loading}
-          >
-            {loading ? 'SENDING...' : 'SEND RESET LINK'}
+          <button className="yellow-button" type="submit">
+            • SEND RESET LINK
           </button>
         </form>
 
         <p className="auth-link">
-          Remember your password? <Link to="/login">Log In</Link>
+          <Link to="/login">Back to Log In</Link>
         </p>
       </div>
-    </div>
+
+    </main>
   )
 }
 
