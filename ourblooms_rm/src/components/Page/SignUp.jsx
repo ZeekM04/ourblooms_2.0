@@ -1,17 +1,20 @@
-
 import { useState } from 'react'
 import { signUp } from '../../Auth'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import signupImage from '../../assets/SignUp/Image.png'
 
 import '../../styles/SignUp.css'
 
+// Create the SignUp component
 function SignUp() {
 
   // Store messages displayed on the page
   const [message, setMessage] = useState('')
 
-  // Function that runs when the form is submitted
+  // Create navigation for moving between pages
+  const navigate = useNavigate()
+
+  // Run this function when the form is submitted
   async function handleSignUp(e) {
 
     // Stop the page from refreshing
@@ -40,14 +43,14 @@ function SignUp() {
 
     // Check if there was an error
     if (error) {
+
+      // Display the error message
       setMessage(error.message)
+
     } else {
 
-      // Show a success message
-      setMessage('Account created!')
-
-      // Clear the form
-      e.target.reset()
+      // Send the user to the Log In page
+      navigate('/login')
     }
   }
 
@@ -109,14 +112,13 @@ function SignUp() {
           </div>
 
           <button className="yellow-button" type="submit">
-             SIGN UP
+            • SIGN UP
           </button>
 
         </form>
 
         <p className="auth-link">{message}</p>
 
-        {/* Link to the Log In page */}
         <p className="auth-link">
           Already have an account? <Link to="/login">Log in</Link>
         </p>
